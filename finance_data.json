@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2025-10-04 19:29",
+        "description": "paisy rec hogye hain",
+        "type": "income",
+        "amount": 10000.0
+    },
+    {
+        "date": "2025-10-04 19:30",
+        "description": "subhan ko diye paisy",
+        "type": "expense",
+        "amount": 150000.0
+    }
+]
